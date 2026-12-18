@@ -1,0 +1,20 @@
+# Josué Gomes
+
+> Telecom e Engenharia de Software: 20+ anos em redes e infraestrutura em
+> ambientes críticos. Etapa atual na Aldak Tecnologia. Escreve o blog
+> CodeX // IA sobre Inteligência Artificial para desenvolvedores iniciantes,
+> na linha "a IA é copiloto, não piloto".
+
+## Páginas principais
+
+- [Site pessoal](https://jjuniordev18.github.io/Meu_Site/): trajetória,
+  competências, projetos e contato.
+- [Blog CodeX // IA](https://jjuniordev18.github.io/codex-blog/): série
+  iniciante sobre Inteligência Artificial.
+- [Artigo 4 — Do conceito à prática](https://jjuniordev18.github.io/codex-blog/artigo-4-ia-na-pratica.html):
+  como usar IA sem deixar de pensar como desenvolvedor.
+
+## Perfis
+
+- GitHub: https://github.com/jjuniordev18
+- Contato exibido no site: juniorgm18@gmail.com
